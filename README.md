@@ -1,4 +1,4 @@
-# 🧠 OnTrack AI: NLP-Powered Habit Tracker
+# OnTrack AI: NLP-Powered Habit Tracker
 
 [![CI/CD Pipeline](https://github.com/qubeena07/Habit-tracker-using-NLP-and-fastapi/actions/workflows/ci.yml/badge.svg)](https://github.com/qubeena07/Habit-tracker-using-NLP-and-fastapi/actions)
 [![Frontend Deployment](https://github.com/qubeena07/Habit-tracker-using-NLP-and-fastapi/actions/workflows/deploy-pages.yml/badge.svg)](https://qubeena07.github.io/Habit-tracker-using-NLP-and-fastapi)
